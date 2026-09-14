@@ -9,7 +9,7 @@ confident enough.
 Built with LangGraph. Runs on Anthropic Claude or Google Gemini, switched by a
 single environment variable.
 
-**Languages:** English · [Русский](README.ru.md) · [Українська](README.ua.md)
+**Languages:** English · [Українська](README.ua.md)
 
 [![CI](https://github.com/igorshkov93/project-7-refactor-crocoblock-support-agent-on-langgraph/actions/workflows/ci.yml/badge.svg)](https://github.com/igorshkov93/project-7-refactor-crocoblock-support-agent-on-langgraph/actions/workflows/ci.yml)
 
