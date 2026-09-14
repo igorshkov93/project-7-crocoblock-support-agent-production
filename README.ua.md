@@ -8,7 +8,7 @@ PHP-сніпети — а коли впевненості бракує, пере
 Побудована на LangGraph. Працює на Anthropic Claude або Google Gemini,
 перемикання — однією змінною середовища.
 
-**Мови:** [English](README.md) · [Русский](README.ru.md) · Українська
+**Мови:** [English](README.md) · Українська
 
 [![CI](https://github.com/igorshkov93/project-7-refactor-crocoblock-support-agent-on-langgraph/actions/workflows/ci.yml/badge.svg)](https://github.com/igorshkov93/project-7-refactor-crocoblock-support-agent-on-langgraph/actions/workflows/ci.yml)
 
